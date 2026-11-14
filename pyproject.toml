@@ -3,7 +3,7 @@ name = "ops-agent"
 version = "0.1.0"
 description = "A small, read-only AI agent that investigates production issues and writes an operator report."
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
 requires-python = ">=3.10"
 dependencies = ["anthropic>=2.8"]
 
