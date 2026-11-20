@@ -1,5 +1,7 @@
 # ops-agent
 
+[![CI](https://github.com/AmeesAnsari/ops-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/AmeesAnsari/ops-agent/actions/workflows/ci.yml) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue) [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 A small, **read-only** AI agent that investigates a production issue and writes an operator report. It uses Claude with four tools (services, metrics, logs, deploys) over a realistic sample environment, and every guardrail is visible in about 150 lines of loop code.
 
 ```
